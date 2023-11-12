@@ -1,4 +1,4 @@
-# Experiment 7: Fast Fourier Transform (FFT) in Python
+# Fast Fourier Transform (FFT) in Python
 
 This project covers the computation and analysis of the Fast Fourier Transform (FFT) for both 1D numerical sequences and 2D spatial images[cite: 2].
 
